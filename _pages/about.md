@@ -2,19 +2,19 @@
 permalink: /
 title: "About Ting Cao"
 author_profile: true
-title_logo:
-  src: /images/tsinghua-air-logo.png
-  alt: Tsinghua AIR
-  link: https://air.tsinghua.edu.cn/en/
+hide_title: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 ## 📣 News
 
-- **09/25/2026:** Three papers have been accepted to **NeurIPS 2026**: [OxyGen](https://arxiv.org/abs/2603.14371), [Learning to Commit](https://arxiv.org/abs/2603.26664), and [AtomWorld-Mem](https://arxiv.org/pdf/2609.31133). See you in Sydney!
-- **09/21/2026:** We hosted the [ICCL Self-Evolving Physical Intelligence Open Day](https://mp.weixin.qq.com/s/zI8GPvOg_nV46EP8UZ4HRA) in Wuxi. Prof. Ya-Qin Zhang opened the event and introduced **Physical Self-Improvement (PSI)**. We presented our closed-loop framework for self-evolving embodied intelligence, including [Zetta](https://air-embodied-brain.github.io/zetta/) and [Zeva](https://air-embodied-brain.github.io/Zeva/).
-- **09/21/2026:** We released [Zeva-Ego: Egocentric Mid-Training with In-Context Causal Learning for Robot Manipulation](https://air-embodied-brain.github.io/Zeva-Ego/), the first framework to learn physical causal priors for robot manipulation from unlabeled egocentric video.
+- **12/18/2026:** [SteerDistill](https://air-embodied-brain.github.io/SteerDistill/) and [MineMem](/publication/2027-01-01-iclr-minemem) have been accepted to **ICLR 2027**.
+- **12/17/2026:** Gave a keynote at the [2026 China Agentic AI Conference](https://mp.weixin.qq.com/s/T3yP-wTccbKMuDS19rngAw).
+- **12/11/2026:** Gave an invited talk at the Australian Centre for Robotics (ACFR), University of Sydney: “[From Demonstrations to Deployment: Self-Evolving Embodied Intelligence in the Real World](https://robotics.sydney.edu.au/acfr-seminar-series-from-demonstrations-to-deployment-self-evolving-embodied-intelligence-in-the-real-world/).”
+- **09/25/2026:** [OxyGen](https://arxiv.org/abs/2603.14371), [Learning to Commit](https://arxiv.org/abs/2603.26664), and [AtomWorld-Mem](https://arxiv.org/pdf/2609.31133) have been accepted to NeurIPS 2026.
+- **09/21/2026:** Hosted the [ICCL Self-Evolving Physical Intelligence Open Day](https://mp.weixin.qq.com/s/zI8GPvOg_nV46EP8UZ4HRA) in Wuxi and presented [Zetta](https://air-embodied-brain.github.io/zetta/) and [Zeva](https://air-embodied-brain.github.io/Zeva/).
+- **09/21/2026:** Released [Zeva-Ego](https://air-embodied-brain.github.io/Zeva-Ego/), which learns physical priors from human-interaction ego-videos.
 
 ## 👋 About Me
 

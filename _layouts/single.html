@@ -26,7 +26,7 @@ layout: default
     <div class="page__inner-wrap">
       {% unless page.header.overlay_color or page.header.overlay_image %}
         <header>
-          {% if page.title %}
+          {% if page.title and page.hide_title != true %}
             <div class="page__title-row">
               <h1 class="page__title" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>
               {% if page.title_logo %}
@@ -71,7 +71,7 @@ layout: default
 
         {% if page.collection == 'publications' or page.collection == 'preprints' %}
         {% if page.citation %}
-          {% assign bib_authors = page.citation | split: ' (' | first %}
+          {% assign bib_authors = page.citation | split: ' (' | first | strip_html %}
           {% assign bib_author_end = bib_authors | slice: -1, 1 %}
           {% if bib_author_end == '.' %}
             {% assign bib_author_length = bib_authors | size | minus: 1 %}
